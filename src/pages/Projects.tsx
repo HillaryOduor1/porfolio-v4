@@ -55,9 +55,9 @@ const Projects = () => {
       description: 'A Prototype/MVP of a comprehensive desktop application for managing access. Features include employee and visitor management, access log tracking, real-time dashboard analytics, offline mode support with sync capabilities, and secure authentication with role-based access control.',
       image: '/projects/acs-dashboard.png',
       technologies: ['Python', 'PySide6', 'SQLite', 'MongoDB', 'FastAPI', 'JWT', 'Keyring', 'PyInstaller'],
-      downloadUrl: 'https://github.com/HillaryOduor1/access_control_system/releases/download/installer_1.2/Access_Control_System_1.2.5_Payload.exe',
+      downloadUrl: 'https://github.com/HillaryOduor1/access_control_system/releases/download/installer_1.2.1/Access_Control_System_1.2.5_Payload.exe',
       category: 'desktop',
-      fileSize: '24.1 MB',
+      fileSize: '24.2 MB',
       version: 'v1.2.5'
     },
     {
